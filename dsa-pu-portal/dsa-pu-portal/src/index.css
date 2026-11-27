@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pu-navy: #002147;
+  --pu-blue: #003366;
+  --pu-gold: #fdb813;
+  --pu-light-bg: #f4f6f9;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
